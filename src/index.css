@@ -1,0 +1,10 @@
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body, #root { height: 100%; }
+body {
+  font-family: Inter, Roboto, "Segoe UI", Arial, sans-serif;
+  background: #f6f8fb;
+  color: #222;
+  padding: 24px;
+}
+

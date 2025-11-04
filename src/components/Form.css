@@ -1,0 +1,47 @@
+.book-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.book-form h2 {
+  margin-bottom: 6px;
+  font-size: 18px;
+}
+
+.book-form label {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  color: #333;
+}
+
+.book-form input {
+  margin-top: 6px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #d7e0ee;
+  font-size: 14px;
+  outline: none;
+}
+.book-form input:focus {
+  border-color: #7aa7ff;
+  box-shadow: 0 0 0 4px rgba(122,167,255,0.08);
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 6px;
+}
+
+.book-form button {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #2b7cff;
+  color: white;
+  font-weight: 600;
+}
+.book-form button:hover { opacity: 0.95; }

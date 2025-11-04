@@ -1,0 +1,67 @@
+.book-list h2 {
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+.book-list .empty {
+  color: #556;
+  padding: 10px;
+}
+
+.book-list ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.book-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #e6eefc;
+  padding: 10px;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.book-main {
+  display: flex;
+  flex-direction: column;
+}
+
+.book-title {
+  font-size: 15px;
+}
+
+.book-author {
+  font-size: 13px;
+  color: #50607a;
+}
+
+.book-cat {
+  margin-top: 6px;
+  font-size: 12px;
+  color: #3a6;
+  background: #ebfff6;
+  padding: 4px 8px;
+  border-radius: 999px;
+  display: inline-block;
+}
+
+.book-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.remove-btn {
+  background: #ff5c5c;
+  border: none;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.remove-btn:hover { opacity: 0.95; }
